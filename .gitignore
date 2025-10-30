@@ -1,0 +1,10 @@
+# Ignore local environment files containing secrets
+# Primary env file used by the project
+/js/env.js
+
+# Also ignore a root-level env.js if present
+/env.js
+
+# Optional: ignore macOS and Windows system files
+.DS_Store
+Thumbs.db
